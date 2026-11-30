@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0292-nim-game) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1952-three-divisors) |
+| [2396-strictly-palindromic-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2413-smallest-even-multiple) |
 | [3024-type-of-triangle](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/3024-type-of-triangle) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0292-nim-game) |
+| [2396-strictly-palindromic-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
 | ------- |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0283-move-zeroes](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0844-backspace-string-compare) |
+| [2396-strictly-palindromic-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2396-strictly-palindromic-number) |
 ## Enumeration
 |  |
 | ------- |
