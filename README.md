@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [2396-strictly-palindromic-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2396-strictly-palindromic-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3174-clear-digits](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/3174-clear-digits) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
