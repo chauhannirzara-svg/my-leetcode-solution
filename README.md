@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0645-set-mismatch) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0292-nim-game) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [2396-strictly-palindromic-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2396-strictly-palindromic-number) |
@@ -168,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0206-reverse-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
