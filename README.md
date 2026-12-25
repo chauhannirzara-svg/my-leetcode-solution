@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0058-length-of-last-word) |
 | [0844-backspace-string-compare](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1108-defanging-an-ip-address) |
 | [1436-destination-city](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1436-destination-city) |
