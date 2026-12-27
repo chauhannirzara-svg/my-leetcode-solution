@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [1773-count-items-matching-a-rule](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1773-count-items-matching-a-rule) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1920-build-array-from-permutation) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1207-unique-number-of-occurrences) |
 | [1436-destination-city](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1436-destination-city) |
+| [1512-number-of-good-pairs](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3668-restore-finishing-order](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/3668-restore-finishing-order) |
 ## Math
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0292-nim-game) |
+| [1512-number-of-good-pairs](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1952-three-divisors) |
 | [2396-strictly-palindromic-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/2396-strictly-palindromic-number) |
@@ -189,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
