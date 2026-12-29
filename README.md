@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0283-move-zeroes) |
+| [0575-distribute-candies](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0268-missing-number) |
+| [0575-distribute-candies](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1207-unique-number-of-occurrences) |
 | [1436-destination-city](https://github.com/chauhannirzara-svg/my-leetcode-solution/tree/master/1436-destination-city) |
